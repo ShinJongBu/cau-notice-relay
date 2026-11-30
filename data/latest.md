@@ -1,8 +1,10 @@
-# 중앙대 공지 중계 — 2026-11-29T19:02:22+09:00 기준
+# 중앙대 공지 중계 — 2026-11-30T19:37:08+09:00 기준
 
 ## 에너지시스템공학부 공지사항 — 정상
 게시판: http://cauese.co.kr/%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0/?term=4
 
+- 2026-11-30 [공지사항 · 중요공지] [LS ELECTRIC 학과 추천 관련](http://cauese.co.kr/ls-electric-%ed%95%99%ea%b3%bc-%ec%b6%94%ec%b2%9c-%ea%b4%80%eb%a0%a8/)
+- 2026-11-30 [공지사항 · 중요공지] [2026-2학기 전공배정 신청 안내](http://cauese.co.kr/2026-2%ed%95%99%ea%b8%b0-%ec%a0%84%ea%b3%b5%eb%b0%b0%ec%a0%95-%ec%8b%a0%ec%b2%ad-%ec%95%88%eb%82%b4/)
 - 2026-11-26 [공지사항 · 중요공지] [2026학년도 2학기 강의평가 실시 안내](http://cauese.co.kr/2026%ed%95%99%eb%85%84%eb%8f%84-2%ed%95%99%ea%b8%b0-%ea%b0%95%ec%9d%98%ed%8f%89%ea%b0%80-%ec%8b%a4%ec%8b%9c-%ec%95%88%eb%82%b4/)
 - 2026-11-26 [공지사항] [[한국원자력협력재단] 2027년 해외 원자력 시설견학 참가자 모집(~12.4(금) 13:00)](http://cauese.co.kr/%ed%95%9c%ea%b5%ad%ec%9b%90%ec%9e%90%eb%a0%a5%ed%98%91%eb%a0%a5%ec%9e%ac%eb%8b%a8-2027%eb%85%84-%ed%95%b4%ec%99%b8-%ec%9b%90%ec%9e%90%eb%a0%a5-%ec%8b%9c%ec%84%a4%ea%b2%ac%ed%95%99-%ec%b0%b8%ea%b0%80/)
 - 2026-11-24 [공지사항] [2027년 동계 기초과학연구원 트랩이온 양자과학연구단 연구 인턴십 모집](http://cauese.co.kr/2027%eb%85%84-%eb%8f%99%ea%b3%84-%ea%b8%b0%ec%b4%88%ea%b3%bc%ed%95%99%ec%97%b0%ea%b5%ac%ec%9b%90-%ed%8a%b8%eb%9e%a9%ec%9d%b4%ec%98%a8-%ec%96%91%ec%9e%90%ea%b3%bc%ed%95%99%ec%97%b0%ea%b5%ac%eb%8b%a8/)
@@ -31,18 +33,18 @@
 - 2026-10-14 [공지사항 · 중요공지] [2026-2학기 에너지시스템공학부 중간시험 일정 안내 및 공정관리지침, 서약서 작성 안내(10월19일 17시 update)](http://cauese.co.kr/2026-2%ed%95%99%ea%b8%b0-%ec%97%90%eb%84%88%ec%a7%80%ec%8b%9c%ec%8a%a4%ed%85%9c%ea%b3%b5%ed%95%99%eb%b6%80-%ec%a4%91%ea%b0%84%ec%8b%9c%ed%97%98-%ec%9d%bc%ec%a0%95-%ec%95%88%eb%82%b4-%eb%b0%8f/)
 - 2026-10-06 [공지사항] [2026학년도 동계 계절학기 교과목 신청 및 일정 안내](http://cauese.co.kr/2026%ed%95%99%eb%85%84%eb%8f%84-%eb%8f%99%ea%b3%84-%ea%b3%84%ec%a0%88%ed%95%99%ea%b8%b0-%ea%b5%90%ea%b3%bc%eb%aa%a9-%ec%8b%a0%ec%b2%ad-%eb%b0%8f-%ec%9d%bc%ec%a0%95-%ec%95%88%eb%82%b4/)
 - 2026-09-30 [공지사항] [2026년 3분기 개인정보 보호 안내](http://cauese.co.kr/2026%eb%85%84-3%eb%b6%84%ea%b8%b0-%ea%b0%9c%ec%9d%b8%ec%a0%95%eb%b3%b4-%eb%b3%b4%ed%98%b8-%ec%95%88%eb%82%b4/)
-- 2026-09-29 [공지사항] [2026년 실험실습비 집행내역 공지](http://cauese.co.kr/2026%eb%85%84-%ec%8b%a4%ed%97%98%ec%8b%a4%ec%8a%b5%eb%b9%84-%ec%a7%91%ed%96%89%eb%82%b4%ec%97%ad-%ea%b3%b5%ec%a7%80/)
-- 2026-09-29 [공지사항 · 중요공지] [2026-2학기 역량강화장학금 시행 안내](http://cauese.co.kr/2026-2%ed%95%99%ea%b8%b0-%ec%97%ad%eb%9f%89%ea%b0%95%ed%99%94%ec%9e%a5%ed%95%99%ea%b8%88-%ec%8b%9c%ed%96%89-%ec%95%88%eb%82%b4/)
 
 ## 중앙대 홈페이지 공지사항 — 정상
 게시판: https://www.cau.ac.kr/cms/FR_CON/index.do?MENU_ID=100
 
+- 2026-11-30 [외부 · 장학] [2027학년도 제14기 운해장학생 선발 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30378)
+- 2026-11-30 [통합 · 행사] [2026학년도 K-Culture 융합센터 개소식 개최 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30377)
+- 2026-11-30 [통합 · 모집] [중앙대학교 언론고시반 ‘언필제(言必齊)’ 동계방학 인턴교육반원 모집](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30376)
 - 2026-11-27 [외부 · 장학] [KC미래장학재단 제10기(2027학년도) 장학생 모집 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30375)
 - 2026-11-27 [다빈치 · 행사] [2026학년도 12월 건강센터 (다빈치) 행사 안내 캘린더](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30374)
 - 2026-11-27 [서울 · 행사] [2026학년도 12월 건강센터 (서울) 행사 안내 캘린더](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30373)
 - 2026-11-27 [통합 · 학사] [2026학년도 2학기 강의평가 시행 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30372)
 - 2026-11-26 [통합 · 모집] [「생성형 AI로 만드는 나만의 3D·AR 콘텐츠 제작 클래스」 참가자 모집 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30371)
-- 2026-11-26 [통합 · 모집] [「AI 버추얼 크리에이터 콘텐츠 제작 클래스」 참가자 모집 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30370)
 - 2026-11-26 [통합 · 모집] [Claude 집중 실습 과정 / AICE · ACP 자격증 취득 과정](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=28391)
 - 2026-11-25 [통합 · 모집] [[홍콩한인상공회] 2027년 상반기 제26차 대학생 인턴십 프로그램 실시 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30369)
 - 2026-11-25 [통합 · 모집] [[중앙대학교] IEEE ICCE 2027 국제학술대회 지원 안내(~11/30)](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30368)
@@ -65,5 +67,3 @@
 - 2026-11-19 [통합 · 모집] [[중앙대학교 창업지원단] 초광역 캡스톤 창업교류캠프 in 여수 참가학생 모집](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30345)
 - 2026-11-18 [외부 · 장학] [2026학년도 2학기 양천장학회 특별장학금 선발 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30344)
 - 2026-11-17 [서울 · 장학] [2026학년도 동계 계절학기 블루메이트(국가근로_장애학생도우미) 모집(서울캠퍼스)](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30342)
-- 2026-11-16 [통합 · 모집] [2027학년도 전반기 커뮤니케이션대학원 신·편입생 추가 모집](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30341)
-- 2026-11-16 [통합 · 모집] [제19기 CAU Global Ambassador 선발 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30340)
