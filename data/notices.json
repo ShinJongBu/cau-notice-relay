@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T03:00:11+09:00",
+ "fetched_at": "2026-12-07T02:53:30+09:00",
  "note": "date/datetime은 한국 시간(KST). text는 본문 앞부분과 이미지 alt 텍스트.",
  "sources": {
   "ese": {
@@ -8,7 +8,7 @@
    "ok": true,
    "method": "wp-json",
    "error": null,
-   "last_success": "2026-12-06T03:00:11+09:00",
+   "last_success": "2026-12-07T02:53:30+09:00",
    "items": [
     {
      "id": 12624,
@@ -351,7 +351,7 @@
    "ok": true,
    "method": "ajax-json",
    "error": null,
-   "last_success": "2026-12-06T03:00:11+09:00",
+   "last_success": "2026-12-07T02:53:30+09:00",
    "items": [
     {
      "id": 30397,
@@ -689,7 +689,7 @@
      "link": "https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=28391",
      "external_link": null,
      "files": 1,
-     "text": "● 동계방학 Claude 집중 실습 과정\n[Claude 집중 실습 과정 신청하기]\n● 동계방학 AICE-BASIC 자격증 취득 과정\n[AICE-BASIC 자격증 취득 과정 신청하기]\n● 동계방학 ACP 자격증 취득 과정\n[ACP 자격증 취득 과정 신청하기]\n● 다빈치캠퍼스 행정인턴 채용공고\n[다빈치캠퍼스 행정인턴 지원하기]\n● 2026년도 예술활동증명 지원사업\n[예술활동증명 지원사업 신청하기]\n● 성공 취업을 위한 1:1 집중 컨설팅\n[신청 링크 ①]\n[신청 링크 ②]\n[이미지 속 텍스트] 2026학년도 동계방학 「일 잘하는 AI 파트너, Claude 집중 실습 과정」 수강신청 수강대상 / AI실무 활용 역량을 갖추고자 하는 중앙인 운영일자 / 2027.01.16(토) ~ 17(일) 4강 x 2시간 수강조건 / 개인 노트북 지참 (Claude 무료 계정 가능) 운영방식 / 이론 강의 후 강사 시연 및 개인 실습 (ZOOM) 일시 / 강의명 / 강의내용 1/16(토) 16-18시 / Claude 아티팩트 소개 코딩 없이 웹앱 · 대시보드 제작 / - 계산기 · 관리표 웹앱 제작 - Excel 표를 대시보드로 전환 - 대화로 수정 및 공유 링크 발행 1/16(토) 19-21시 / AI 업무 위임과 스킬 자료 조사 · 문서 작성 실무 - PDF 보고서 요약 - 웹 조사 후 Word 보고서 작성 - Excel 분석 · 차트 - 보고서 양식을 스킬로 저장 1/17(일) 16-18시 자연어로 웹사이트 · 서비스 제작 / - 말로 기획하기 (목적 · 대상 · 페이지 구성) - 아티팩트로 웹사이트 제작 - 모바일 화면 점검 · 수정 및 주소로 공유 1/17(일) 19-21시 / MCP · 커넥터 연동 AI 에이전트 구축 / - MCP · 커넥터 · 에이전트 개념 이해 - Gmail · 캘린더 · Drive 연결 - 프로젝트 지침 + 커넥터로 업무 에이전트 제작 ※ 세부 사항은 진행 상황에 따라 변경될 수 있습니다. 신청문의 02-3429-3193 / 031-670-3456 CAU 중앙대학교 인재개발센터 / 2026학년도동계방학 AICE-BASIC 자격증 취득 과정 혜택안내 AICE BASIC 자격인증 시험 실시 (응시료 지원) 강의 일자 2026. 12. 28(월) ~ 2027. 1. 6(수) 총 6회차 강의방식 실시간 ZOOM 강의 (URL은 추후 개별 공지) 신청 문의 02-3429-3193 / 031-670-3456 수강신청 일시 / 강의명 / 강의내용 12/28(월) 19:00-21:40 / AICE Basic 소개 전체 과정 개요 및 기본 개념 잡기 …"
+     "text": null
     },
     {
      "id": 30367,
@@ -848,29 +848,29 @@
      "text": null
     },
     {
-     "id": 30346,
-     "date": "2026-11-20",
-     "datetime": "2026-11-20 11:20",
-     "title": "[중앙대학교] ICEIC 2027 국제학술대회 지원 안내(~12/6)",
-     "dept": "관리자",
-     "campus": "통합",
-     "type": "모집",
-     "link": "https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30346",
+     "id": 30338,
+     "date": "2026-11-16",
+     "datetime": "2026-11-16 13:25",
+     "title": "삼성꿈장학재단 글로벌 희망장학금 장학생 선발 공고",
+     "dept": "학생지원팀(서울)",
+     "campus": "외부",
+     "type": "장학",
+     "link": "https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30338",
      "external_link": null,
-     "files": 1,
+     "files": 3,
      "text": null
     },
     {
-     "id": 30341,
+     "id": 30337,
      "date": "2026-11-16",
-     "datetime": "2026-11-16 15:53",
-     "title": "2027학년도 전반기 커뮤니케이션대학원 신·편입생 추가 모집",
+     "datetime": "2026-11-16 11:35",
+     "title": "[총상금 7,000만 원] 「필전 2026 - 조선 백일장」 참가자 모집 (~12/15)",
      "dept": "관리자",
-     "campus": "통합",
-     "type": "모집",
-     "link": "https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30341",
+     "campus": "외부",
+     "type": "행사",
+     "link": "https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30337",
      "external_link": null,
-     "files": 0,
+     "files": 1,
      "text": null
     }
    ]
