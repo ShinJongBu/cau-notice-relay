@@ -1,6 +1,6 @@
-# 중앙대 공지 중계 — 2026-12-19T00:46:30+09:00 기준
+# 중앙대 공지 중계 — 2026-12-19T23:59:36+09:00 기준
 
-## 에너지시스템공학부 공지사항 — 정상
+## 에너지시스템공학부 공지사항 — 실패 (RuntimeError: wp-json: URLError(TimeoutError('timed out')) / rss: URLError(TimeoutError('timed out')))
 게시판: http://cauese.co.kr/%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0/?term=4
 
 - 2026-12-14 [공지사항] [[중앙대학교] 2026년 한국형 온라인 공개강좌(K-MOOC) XR 온라인 특강 홍보](http://cauese.co.kr/%ec%a4%91%ec%95%99%eb%8c%80%ed%95%99%ea%b5%90-2026%eb%85%84-%ed%95%9c%ea%b5%ad%ed%98%95-%ec%98%a8%eb%9d%bc%ec%9d%b8-%ea%b3%b5%ea%b0%9c%ea%b0%95%ec%a2%8ck-mooc-xr-%ec%98%a8%eb%9d%bc%ec%9d%b8/)
