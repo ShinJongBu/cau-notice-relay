@@ -1,6 +1,6 @@
-# 중앙대 공지 중계 — 2026-12-19T23:59:36+09:00 기준
+# 중앙대 공지 중계 — 2026-12-21T00:15:18+09:00 기준
 
-## 에너지시스템공학부 공지사항 — 실패 (RuntimeError: wp-json: URLError(TimeoutError('timed out')) / rss: URLError(TimeoutError('timed out')))
+## 에너지시스템공학부 공지사항 — 정상
 게시판: http://cauese.co.kr/%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0/?term=4
 
 - 2026-12-14 [공지사항] [[중앙대학교] 2026년 한국형 온라인 공개강좌(K-MOOC) XR 온라인 특강 홍보](http://cauese.co.kr/%ec%a4%91%ec%95%99%eb%8c%80%ed%95%99%ea%b5%90-2026%eb%85%84-%ed%95%9c%ea%b5%ad%ed%98%95-%ec%98%a8%eb%9d%bc%ec%9d%b8-%ea%b3%b5%ea%b0%9c%ea%b0%95%ec%a2%8ck-mooc-xr-%ec%98%a8%eb%9d%bc%ec%9d%b8/)
@@ -48,7 +48,6 @@
 - 2026-12-16 [서울 · 모집] [2027학년도 1학기 서울캠퍼스 생활관 입관 신청 안내 - 수시/재외국민 전형 신입생 -](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30431)
 - 2026-12-16 [서울 · 모집] [2027학년도 1학기 서울캠퍼스 생활관 입관 신청 안내 - 재학생(학부/대학원) -](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30430)
 - 2026-12-16 [외부 · 장학] [2027학년도 DB김준기문화재단 드림리더 장학생 선발 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30429)
-- 2026-12-16 [통합 · 모집] [2027학년도 전반기 일반대학원 일반전형 2차모집 신입생 모집 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30428)
 - 2026-12-16 [통합 · 일반] [2026학년도 동계 English Clinic Advanced(ECA) 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30427)
 - 2026-12-15 [통합 · 모집] [2027학년도 1학기 경영전문대학원 교육조교 모집 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30426)
 - 2026-12-15 [통합 · 행사] [[학생생활상담센터(다빈치)] '나는 왜 내 감정이 힘들까?' – 감정의 이해와 건강한 활용을 위한 심리특강 안내 –](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30425)
@@ -67,3 +66,4 @@
 - 2026-12-14 [통합 · 모집] [2026년 K-MOOC XR 기반 온라인 웨비나 특강(12.22. 실시간 라이브)](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30410)
 - 2026-12-14 [외부 · 모집] [2027 충청 유니버시아드대회 대학생 자원봉사자 모집 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30409)
 - 2026-12-10 [외부 · 장학] [2027-1학기 농림축산식품부 한국농어촌희망재단 청년창업농 장학금 신청 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30407)
+- 2026-12-10 [통합 · 모집] [[중앙대학교] 반도체 공정실습 외부교육(렛유인) 수강료 지원 안내(27년 2월 동계교육)(~1/24)](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30406)
