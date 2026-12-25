@@ -1,4 +1,4 @@
-# 중앙대 공지 중계 — 2026-12-25T01:30:26+09:00 기준
+# 중앙대 공지 중계 — 2026-12-26T01:35:57+09:00 기준
 
 ## 에너지시스템공학부 공지사항 — 정상
 게시판: http://cauese.co.kr/%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0/?term=4
@@ -56,7 +56,6 @@
 - 2026-12-21 [외부 · 장학] [2027년 종근당고촌학사 신규 입사생 모집 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30447)
 - 2026-12-21 [외부 · 장학] [2027년 종근당고촌재단 생활비 장학생 모집 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30446)
 - 2026-12-21 [외부 · 장학] [봉앤설 선순환장학금 2027년 엘리멘탈 트랙 장학생 선발 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30445)
-- 2026-12-21 [통합 · 모집] [2026학년도 동계 AI·SW 융합 학부연구생 모집 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30444)
 - 2026-12-21 [외부 · 장학] [KC미래장학재단 제10기(2027학년도) 장학생 모집 안내(기간 연장 12/31 16시까지)](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30375)
 - 2026-12-21 [통합 · 모집] [언론고시반 ‘언필제(言必齊)’ 2026학년도 동계 인턴반원 모집 최종 합격자 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30442)
 - 2026-12-21 [통합 · 모집] [2027학년도 전반기 커뮤니케이션대학원 신·편입생(추가2차) 모집](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30441)
@@ -67,3 +66,4 @@
 - 2026-12-17 [서울 · 일반] [2027학년도 편입학 필기고사 관련 캠퍼스 출입 통제 안내(1월 10일)](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30433)
 - 2026-12-17 [외부 · 장학] [2027학년도 제14기 운해장학재단 운해장학생 선발 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30378)
 - 2026-12-16 [서울 · 모집] [2027학년도 1학기 서울캠퍼스 생활관 입관 신청 안내 - 수시/재외국민 전형 신입생 -](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30431)
+- 2026-12-16 [서울 · 모집] [2027학년도 1학기 서울캠퍼스 생활관 입관 신청 안내 - 재학생(학부/대학원) -](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30430)
