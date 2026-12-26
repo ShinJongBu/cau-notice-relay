@@ -1,6 +1,6 @@
-# 중앙대 공지 중계 — 2026-12-26T01:35:57+09:00 기준
+# 중앙대 공지 중계 — 2026-12-27T00:42:00+09:00 기준
 
-## 에너지시스템공학부 공지사항 — 정상
+## 에너지시스템공학부 공지사항 — 실패 (RuntimeError: wp-json: URLError(TimeoutError('timed out')) / rss: URLError(TimeoutError('timed out')))
 게시판: http://cauese.co.kr/%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0/?term=4
 
 - 2026-12-24 [공지사항 · 중요공지] [2027년 2월 학부졸업대상자 졸업사정 및 학사학위취득 유예 신청 안내](http://cauese.co.kr/2027%eb%85%84-2%ec%9b%94-%ed%95%99%eb%b6%80%ec%a1%b8%ec%97%85%eb%8c%80%ec%83%81%ec%9e%90-%ec%a1%b8%ec%97%85%ec%82%ac%ec%a0%95-%eb%b0%8f-%ed%95%99%ec%82%ac%ed%95%99%ec%9c%84%ec%b7%a8%eb%93%9d-%ec%9c%a0/)
