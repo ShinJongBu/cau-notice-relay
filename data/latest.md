@@ -1,6 +1,6 @@
-# 중앙대 공지 중계 — 2026-12-27T00:42:00+09:00 기준
+# 중앙대 공지 중계 — 2026-12-28T01:11:16+09:00 기준
 
-## 에너지시스템공학부 공지사항 — 실패 (RuntimeError: wp-json: URLError(TimeoutError('timed out')) / rss: URLError(TimeoutError('timed out')))
+## 에너지시스템공학부 공지사항 — 정상
 게시판: http://cauese.co.kr/%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0/?term=4
 
 - 2026-12-24 [공지사항 · 중요공지] [2027년 2월 학부졸업대상자 졸업사정 및 학사학위취득 유예 신청 안내](http://cauese.co.kr/2027%eb%85%84-2%ec%9b%94-%ed%95%99%eb%b6%80%ec%a1%b8%ec%97%85%eb%8c%80%ec%83%81%ec%9e%90-%ec%a1%b8%ec%97%85%ec%82%ac%ec%a0%95-%eb%b0%8f-%ed%95%99%ec%82%ac%ed%95%99%ec%9c%84%ec%b7%a8%eb%93%9d-%ec%9c%a0/)
@@ -43,13 +43,10 @@
 - 2026-12-23 [통합 · 모집] [CAU AI 창업해커톤 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30460)
 - 2026-12-23 [외부 · 일반] [병역판정검사 일자 및 장소 본인선택 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30459)
 - 2026-12-23 [외부 · 모집] [[한국학중앙연구원] 한국학대학원 2027년도 청계서당 전문가과정 5기 모집](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30458)
-- 2026-12-23 [다빈치 · 장학] [(다빈치) 2026학년도 동계방학 교내 근로지 국가근로장학생 추가 모집](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30457)
-- 2026-12-23 [다빈치 · 장학] [(다빈치) 2026학년도 동계방학 교외 근로지 국가근로장학생 추가 모집](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30456)
 - 2026-12-23 [외부 · 모집] [2027년 1월 각 군 현역병 모집계획](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30455)
 - 2026-12-22 [외부 · 모집] [서울기록원 어린이 기록체험실 자원봉사자 모집](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30454)
 - 2026-12-22 [통합 · 모집] [대학원 신문사 2027년 편집 위원 모집](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30453)
 - 2026-12-22 [서울 · 장학] [(서울) 2026학년도 동계방학 국가근로장학금 일반교내·외근로 추가 신청 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30452)
-- 2026-12-22 [서울 · 일반] [[시설팀] 104관 전기실 개보수에 따른 도보 일부 통제 및 204관 노후 전기설비 교체에 따른 정전 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30451)
 - 2026-12-22 [통합 · 모집] [[교수학습개발센터] AX시대, 데이터로 답을 찾는 실전 분석법(AI특강 3차)](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30450)
 - 2026-12-22 [다빈치 · 장학] [(다빈치) 2026학년도 동계방학 다빈치캠퍼스 국가근로장학금(집중근로) 선발 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30449)
 - 2026-12-22 [통합 · 모집] [[앵커사업]「2027 CAU AI 로봇 아이디어 경진대회」참가팀 모집 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30448)
@@ -67,3 +64,6 @@
 - 2026-12-17 [외부 · 장학] [2027학년도 제14기 운해장학재단 운해장학생 선발 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30378)
 - 2026-12-16 [서울 · 모집] [2027학년도 1학기 서울캠퍼스 생활관 입관 신청 안내 - 수시/재외국민 전형 신입생 -](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30431)
 - 2026-12-16 [서울 · 모집] [2027학년도 1학기 서울캠퍼스 생활관 입관 신청 안내 - 재학생(학부/대학원) -](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30430)
+- 2026-12-16 [외부 · 장학] [2027학년도 DB김준기문화재단 드림리더 장학생 선발 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30429)
+- 2026-12-15 [통합 · 모집] [2027학년도 1학기 경영전문대학원 교육조교 모집 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30426)
+- 2026-12-15 [통합 · 행사] [[학생생활상담센터(다빈치)] '나는 왜 내 감정이 힘들까?' – 감정의 이해와 건강한 활용을 위한 심리특강 안내 –](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30425)
