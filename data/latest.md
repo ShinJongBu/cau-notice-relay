@@ -1,4 +1,4 @@
-# 중앙대 공지 중계 — 2026-12-29T05:01:26+09:00 기준
+# 중앙대 공지 중계 — 2026-12-30T02:16:19+09:00 기준
 
 ## 에너지시스템공학부 공지사항 — 정상
 게시판: http://cauese.co.kr/%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0/?term=4
@@ -37,6 +37,7 @@
 ## 중앙대 홈페이지 공지사항 — 정상
 게시판: https://www.cau.ac.kr/cms/FR_CON/index.do?MENU_ID=100
 
+- 2026-12-29 [다빈치 · 장학] [(다빈치) 2026학년도 동계방학 다빈치캠퍼스 국가근로장학금(교내•교외근로) 추가 선발 안내](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30470)
 - 2026-12-28 [외부 · 장학] [우양재단 2027학년도 마루·나래·다솜 신규 장학생 모집 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30469)
 - 2026-12-28 [외부 · 장학] [이한열기념사업회 2027년도 이한열 장학생 선발 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30468)
 - 2026-12-28 [외부 · 장학] [인천공항 가치점프 7기 대학생 교육봉사자 모집 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30467)
@@ -66,4 +67,3 @@
 - 2026-12-17 [통합 · 모집] [[중앙대학교] KCS 2027 (제34회 한국반도체학술대회) 참가 지원 안내 (~1/3)](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30434)
 - 2026-12-17 [서울 · 일반] [2027학년도 편입학 필기고사 관련 캠퍼스 출입 통제 안내(1월 10일)](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30433)
 - 2026-12-17 [외부 · 장학] [2027학년도 제14기 운해장학재단 운해장학생 선발 공고](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30378)
-- 2026-12-16 [서울 · 모집] [2027학년도 1학기 서울캠퍼스 생활관 입관 신청 안내 - 수시/재외국민 전형 신입생 -](https://www.cau.ac.kr/cms/FR_CON/BoardView.do?MENU_ID=100&CONTENTS_NO=1&SITE_NO=2&BOARD_SEQ=4&BBS_SEQ=30431)
